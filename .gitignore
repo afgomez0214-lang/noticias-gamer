@@ -1,0 +1,16 @@
+# Entornos virtuales y caché de Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+env/
+
+# Secretos y variables de entorno
+.env
+.streamlit/secrets.toml
+
+# Sistema operativo e IDEs
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
